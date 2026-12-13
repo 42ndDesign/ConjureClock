@@ -40,6 +40,12 @@ If more than one source applies, ConjureClock uses the earliest time. Logging ba
 - Alt data is shared through saved variables, which the game writes when you log out. Switching characters works. Some WoW Forever beta builds lose other characters' saved data when the client restarts.
 - Bags are scanned outside combat only.
 
+## Development
+
+Every push runs the shared checks from [42ndDesign/addon-ci](https://github.com/42ndDesign/addon-ci): luacheck and
+a smoke test against a fake client, once per class. A release tag only packages and uploads if these pass.
+New WoW API calls need adding to `.luacheckrc`.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

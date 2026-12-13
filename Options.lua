@@ -1,6 +1,6 @@
 -- ConjureClock: options panel (Esc > Options > AddOns > ConjureClock).
 
-local ADDON, ns = ...
+local _, ns = ...
 local Opt = { settings = {} }
 ns.Options = Opt
 

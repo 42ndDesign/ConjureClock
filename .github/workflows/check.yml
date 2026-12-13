@@ -1,0 +1,18 @@
+name: Check
+
+# Lint and smoke-test the addon on every push and pull request. The release
+# workflow calls this too, so a broken build is never uploaded.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: 42ndDesign/addon-ci/.github/workflows/check.yml@v1
+    # with:
+    #   test-command: lua tests/run.lua   # the addon's own tests, if any

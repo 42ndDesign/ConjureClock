@@ -1,6 +1,6 @@
 -- ConjureClock: the movable on-screen indicator.
 
-local ADDON, ns = ...
+local _, ns = ...
 local Ind = {}
 ns.Indicator = Ind
 
