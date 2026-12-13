@@ -36,6 +36,5 @@ read_globals = {
 
 -- The smoke test setup fakes client constants.
 files["tests/smoke_setup.lua"] = {
-  globals = { "NUM_BAG_SLOTS" },
-  read_globals = { "AddonCI" },
+  globals = { "AddonCI", "NUM_BAG_SLOTS" },
 }
