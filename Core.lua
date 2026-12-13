@@ -65,7 +65,7 @@ local DEMO_KEY = "Demo-ConjureClock"
 local DEMO_ITEM = 8079 -- Conjured Crystal Water
 local PREFIX = "|cff69ccf0ConjureClock|r: "
 
-function ns:Print(msg)
+function ns.Print(_, msg)
 	DEFAULT_CHAT_FRAME:AddMessage(PREFIX .. msg)
 end
 
@@ -339,7 +339,7 @@ function ns:GetActive()
 				if remaining < -self.settings.keepExpiredSeconds then
 					self.db.chars[key] = nil
 				else
-					local count, label = 0, nil
+					local count, label = 0
 					for _, it in ipairs(e.items or {}) do count = count + (it.count or 1) end
 					if e.items and #e.items == 1 then label = e.items[1].name else label = "conjured items" end
 					local displayName = self:DisplayName(key, e)
