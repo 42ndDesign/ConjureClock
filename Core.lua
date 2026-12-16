@@ -339,7 +339,8 @@ function ns:GetActive()
 				if remaining < -self.settings.keepExpiredSeconds then
 					self.db.chars[key] = nil
 				else
-					local count, label = 0
+					local count = 0
+					local label
 					for _, it in ipairs(e.items or {}) do count = count + (it.count or 1) end
 					if e.items and #e.items == 1 then label = e.items[1].name else label = "conjured items" end
 					local displayName = self:DisplayName(key, e)
