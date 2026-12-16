@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.2
+## 0.2.0
 - No gameplay changes: automated checks and small code cleanups.
 
 ## 0.1.1
